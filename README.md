@@ -21,6 +21,8 @@ focus     software that feels alive
 ```
 
 
+<img src="./assets/metrics.svg" alt="Activity, languages and telemetry" width="100%" />
+
 <sub>AUDIO SIGNAL —</sub>
 
 [![spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=312rdscr5t6e42pqi6hw3pwcawoe&cover_image=true&theme=spotify-embed&show_offline=true&background_color=060708&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=c8ff3d&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=312rdscr5t6e42pqi6hw3pwcawoe&redirect=true)
