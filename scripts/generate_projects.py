@@ -1,43 +1,25 @@
 #!/usr/bin/env python3
-"""Generate assets/projects.svg — ASCII project card, black/acid-lime system."""
+"""Generate assets/projects.svg — compact ASCII project index.
+
+One row per project: adding a project = append to PROJECTS, rerun.
+Height grows by ROW_H per project, nothing else changes.
+"""
 import html
 from pathlib import Path
 
-# Warning triangle, density-filled, coloured green -> yellow -> orange -> red
-TRIANGLE = [
-    ("          /\\          ", "#C8FF3D"),
-    ("         /##\\         ", "#C8FF3D"),
-    ("        /#!!#\\        ", "#A3E635"),
-    ("       /##!!##\\       ", "#FACC15"),
-    ("      /###!!###\\      ", "#FACC15"),
-    ("     /####!!####\\     ", "#FBBF24"),
-    ("    /#####!!#####\\    ", "#FB923C"),
-    ("   /######!!######\\   ", "#FB923C"),
-    ("  /#######..#######\\  ", "#F97316"),
-    (" /##################\\ ", "#EF4444"),
-    ("/____________________\\", "#EF4444"),
+# glyph, name, one-line description, stack, status, status colour
+PROJECTS = [
+    ("/!\\", "FIRST WARNING",
+     "disaster early-warning sim — 6 hazards, drills, rescue game",
+     "HTML · JS", "LIVE", "#C8FF3D"),
+    ("[ ]", "NEXT SIGNAL", "slot open — shipping soon", "—", "QUEUED", "#8A8F8C"),
+    ("[ ]", "NEXT SIGNAL", "slot open — shipping soon", "—", "QUEUED", "#8A8F8C"),
 ]
-SCENE = (
-    [("   ((        ))   ", "#7DD3FC", True)]
-    + [(s, c, False) for s, c in TRIANGLE]
-    + [
-        ("   _   _      _    _   ", "#A7ADA9", False),
-        ("  |_| |_|_   |_|  |_|_ ", "#8A8F8C", False),
-        ("~  ~~~   ~  ~~~~  ~  ~~", "#38BDF8", False),
-    ]
-)
-DESC = [
-    "Interactive disaster management & early",
-    "warning. Simulate the hazard, watch the",
-    "siren level change, drill the decision.",
-]
-DATA = [
-    ("HAZARDS", "06 · flood cyclone quake +3"),
-    ("MODES", "monitor guide prepare drill"),
-    ("STACK", "html · css · js — one file"),
-    ("SIZE", "64 KB · zero dependencies"),
-    ("SOURCES", "IMD · INCOIS · NDMA SACHET"),
-]
+
+W = 1200
+HEADER_H = 96
+ROW_H = 64
+FOOTER_H = 44
 
 
 def esc(s):
@@ -45,66 +27,71 @@ def esc(s):
 
 
 def main():
+    h = HEADER_H + ROW_H * len(PROJECTS) + FOOTER_H
+    live = sum(1 for p in PROJECTS if p[4] == "LIVE")
     out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" '
-        'aria-label="Projects — First Warning, interactive disaster management '
-        'and early warning app, live">',
-        '<rect width="1200" height="560" fill="#060708"/>',
-        '<rect x="28" y="28" width="1144" height="504" fill="none" stroke="#8A8F8C" '
-        'stroke-opacity=".45" stroke-dasharray="10 8"/>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" role="img" '
+        'aria-label="Projects — First Warning, disaster early-warning sim, live">',
+        f'<rect width="{W}" height="{h}" fill="#060708"/>',
+        f'<rect x="28" y="28" width="{W - 56}" height="{h - 56}" fill="none" '
+        'stroke="#8A8F8C" stroke-opacity=".45" stroke-dasharray="10 8"/>',
         '<g font-family="ui-monospace,Menlo,Consolas,monospace">',
-        '<text x="600" y="86" text-anchor="middle" font-size="25" font-weight="700" '
-        'letter-spacing="5" fill="#C8FF3D">PROJECTS</text>',
-        '<line x1="72" y1="112" x2="1128" y2="112" stroke="#ffffff" stroke-opacity=".14"/>',
+        '<text x="72" y="76" font-size="24" font-weight="700" letter-spacing="5" '
+        'fill="#C8FF3D">PROJECTS</text>',
+        f'<text x="1128" y="76" text-anchor="end" font-size="15" letter-spacing="2" '
+        f'fill="#8A8F8C">{live:02d} LIVE · {len(PROJECTS) - live:02d} SLOTS OPEN</text>',
+        '<line x1="72" y1="96" x2="1128" y2="96" stroke="#ffffff" stroke-opacity=".14"/>',
     ]
-    # Left: ASCII scene, 15 lines x 25px from y=152 -> last baseline 502
-    y = 152
-    for s, c, pulse in SCENE:
-        anim = ('<animate attributeName="opacity" values="1;.25;1" dur="2.4s" '
-                'repeatCount="indefinite"/>') if pulse else ""
-        if "!!" in s:
-            pre, rest = s.split("!!", 1)
-            body = f'{esc(pre)}<tspan fill="#060708">!!</tspan>{esc(rest)}'
+    y = HEADER_H
+    for i, (glyph, name, desc, stack, status, colour) in enumerate(PROJECTS, 1):
+        top = y
+        name_y = top + 30
+        desc_y = top + 54
+        dim = status != "LIVE"
+        name_fill = "#8A8F8C" if dim else "#F4F4F2"
+        out += [
+            f'<text x="72" y="{name_y}" font-size="17" fill="#7DD3FC">{i:02d}</text>',
+            f'<text x="122" y="{name_y}" xml:space="preserve" font-size="19" '
+            f'font-weight="700" fill="{colour}">{esc(glyph)}</text>',
+            f'<text x="196" y="{name_y}" font-size="21" font-weight="800" '
+            f'letter-spacing="1" fill="{name_fill}">{esc(name)}</text>',
+            f'<text x="196" y="{desc_y}" font-size="16" fill="#A7ADA9">{esc(desc)}</text>',
+            f'<text x="880" y="{name_y}" font-size="15" letter-spacing="1" '
+            f'fill="#8A8F8C">{esc(stack)}</text>',
+        ]
+        if status == "LIVE":
+            out.append(
+                f'<circle cx="1032" cy="{name_y - 6}" r="5" fill="{colour}">'
+                '<animate attributeName="opacity" values="1;.2;1" dur="1.6s" '
+                'repeatCount="indefinite"/></circle>'
+            )
         else:
-            body = esc(s)
+            out.append(
+                f'<circle cx="1032" cy="{name_y - 6}" r="5" fill="none" '
+                f'stroke="{colour}" stroke-width="1.5"/>'
+            )
         out.append(
-            f'<text x="150" y="{y}" xml:space="preserve" font-size="19" '
-            f'font-weight="700" fill="{c}">{body}{anim}</text>'
+            f'<text x="1048" y="{name_y}" font-size="15" font-weight="700" '
+            f'letter-spacing="2" fill="{colour}">{status}</text>'
         )
-        y += 25
+        y += ROW_H
+        if i < len(PROJECTS):
+            out.append(
+                f'<line x1="72" y1="{y}" x2="1128" y2="{y}" stroke="#ffffff" '
+                'stroke-opacity=".08"/>'
+            )
     out += [
-        '<line x1="540" y1="132" x2="540" y2="492" stroke="#ffffff" stroke-opacity=".14"/>',
-        '<text x="580" y="168" font-size="17" letter-spacing="3" fill="#7DD3FC">'
-        '01 / SELECTED WORK</text>',
-        '<circle cx="1046" cy="160" r="6" fill="#C8FF3D">'
-        '<animate attributeName="opacity" values="1;.2;1" dur="1.6s" '
-        'repeatCount="indefinite"/></circle>',
-        '<text x="1062" y="168" font-size="17" font-weight="700" letter-spacing="3" '
-        'fill="#C8FF3D">LIVE</text>',
-        '<text x="580" y="222" font-size="44" font-weight="800" letter-spacing="2" '
-        'fill="#F4F4F2">FIRST WARNING</text>',
-    ]
-    y = 258
-    for s in DESC:
-        out.append(f'<text x="580" y="{y}" font-size="19" fill="#A7ADA9">{esc(s)}</text>')
-        y += 28
-    y = 366
-    for k, v in DATA:
-        out.append(f'<text x="580" y="{y}" font-size="16" letter-spacing="2" '
-                   f'fill="#8A8F8C">{k}</text>')
-        out.append(f'<text x="716" y="{y}" font-size="18" fill="#F4F4F2">{esc(v)}</text>')
-        y += 30
-    out += [
-        '<line x1="580" y1="500" x2="1128" y2="500" stroke="#ffffff" stroke-opacity=".14"/>',
-        '<text x="580" y="526" font-size="17" fill="#8A8F8C">'
+        f'<line x1="72" y1="{y + 8}" x2="1128" y2="{y + 8}" stroke="#ffffff" '
+        'stroke-opacity=".14"/>',
+        f'<text x="72" y="{y + 34}" font-size="15" fill="#8A8F8C">'
         '<tspan fill="#C8FF3D">▸ </tspan>vldcxm.github.io/disaster-management</text>',
-        '<text x="285" y="526" text-anchor="middle" font-size="14" letter-spacing="3" '
-        'fill="#8A8F8C">SIGNAL · FW-01</text>',
+        f'<text x="1128" y="{y + 34}" text-anchor="end" font-size="14" '
+        'letter-spacing="3" fill="#8A8F8C">VLDCXM · INDEX</text>',
         '</g></svg>',
     ]
     dest = Path(__file__).resolve().parent.parent / "assets" / "projects.svg"
     dest.write_text("\n".join(out) + "\n")
-    print(f"wrote {dest}")
+    print(f"wrote {dest} ({W}x{h}, {len(PROJECTS)} rows)")
 
 
 if __name__ == "__main__":

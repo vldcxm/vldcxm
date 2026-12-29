@@ -13,9 +13,6 @@ focus     software that feels alive
 ```
 
 
-<a href="https://vldcxm.github.io/disaster-management/"><img src="./assets/projects.svg" alt="Projects — First Warning, interactive disaster management and early warning app, live" width="100%" /></a>
-
-[![Live](https://img.shields.io/badge/Live-Open%20app-3F6212?style=flat-square&labelColor=060708)](https://vldcxm.github.io/disaster-management/)
-[![Code](https://img.shields.io/badge/Code-disaster--management-3F6212?style=flat-square&labelColor=060708)](https://github.com/vldcxm/disaster-management)
+<a href="https://vldcxm.github.io/disaster-management/"><img src="./assets/projects.svg?v=2" alt="Projects — First Warning, disaster early-warning sim, live" width="100%" /></a>
 
 <img src="./assets/metrics.svg" alt="Activity, languages and telemetry" width="100%" />
