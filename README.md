@@ -4,7 +4,7 @@
 [![Email](https://img.shields.io/badge/Email-Say%20hello-3F6212?style=flat-square&labelColor=060708)](mailto:amrit.exe@icloud.com)
 ![Profile views](https://komarev.com/ghpvc/?username=vldcxm&label=Profile%20views&color=3F6212&style=flat-square)
 
-<img src="./assets/about.svg" alt="About me — key signals" width="100%" />
+<img src="./assets/about.svg?v=2" alt="About me — key signals" width="100%" />
 
 ```text
 status    building / exploring
