@@ -18,6 +18,17 @@
   <text x="72" y="422" font-size="23" font-weight="700" fill="#F4F4F2"><tspan fill="#C8FF3D">&gt; </tspan>Operating Principle</text>
   <text x="102" y="454" font-size="19" fill="#A7ADA9">If it looks like everyone else's, start again.</text>
 
+  <line x1="772" y1="132" x2="772" y2="462" stroke="#ffffff" stroke-opacity=".14"/>
+  <text x="800" y="196" xml:space="preserve" font-size="19" fill="#C8FF3D">        .-~~~~~~~~-.</text>
+  <text x="800" y="223" xml:space="preserve" font-size="19" fill="#C8FF3D">     .~              ~.</text>
+  <text x="800" y="250" xml:space="preserve" font-size="19" fill="#C8FF3D">    /     .-~~~~-.     \</text>
+  <text x="800" y="277" xml:space="preserve" font-size="19" fill="#C8FF3D">   /    .'        '.    \</text>
+  <text x="800" y="304" xml:space="preserve" font-size="19" fill="#C8FF3D">--/----/------------\----\--</text>
+  <text x="800" y="331" xml:space="preserve" font-size="19" fill="#C8FF3D">   \    '.        .'    /</text>
+  <text x="800" y="358" xml:space="preserve" font-size="19" fill="#C8FF3D">    \     '-....-'     /</text>
+  <text x="800" y="385" xml:space="preserve" font-size="19" fill="#C8FF3D">     '.              .'</text>
+  <text x="800" y="412" xml:space="preserve" font-size="19" fill="#C8FF3D">       '-..........-'</text>
+  <text x="959" y="452" text-anchor="middle" font-size="14" letter-spacing="3" fill="#8A8F8C">VLDCXM · ORBIT-01</text>
   <line x1="72" y1="478" x2="1128" y2="478" stroke="#ffffff" stroke-opacity=".14"/>
   <text x="72" y="504" font-size="16" fill="#8A8F8C">Now: <tspan fill="#C8FF3D">AI/ML · Python + JavaScript</tspan></text>
   <text x="640" y="504" font-size="16" fill="#8A8F8C">Learning: <tspan fill="#7DD3FC">how intelligent systems work</tspan></text>
