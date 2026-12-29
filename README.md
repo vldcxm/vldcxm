@@ -13,4 +13,8 @@ focus     software that feels alive
 ```
 
 
+## Projects
+
+▸ **[First Warning](https://vldcxm.github.io/disaster-management/)** — interactive disaster management & early warning app. Simulate a flood, cyclone, earthquake, landslide, heatwave or tsunami on a coastal village, run decision drills, pack a go-bag, and play the flood rescue game. One HTML file, no build step. [Live](https://vldcxm.github.io/disaster-management/) · [Code](https://github.com/vldcxm/disaster-management)
+
 <img src="./assets/metrics.svg" alt="Activity, languages and telemetry" width="100%" />
