@@ -14,5 +14,3 @@ focus     software that feels alive
 
 
 <img src="./assets/metrics.svg" alt="Activity, languages and telemetry" width="100%" />
-
-<sub>the header above redraws itself every day — its constellation is seeded by the date, so no two days look the same.</sub>
