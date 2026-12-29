@@ -2,6 +2,16 @@
 
 cs student, building software and exploring ai. learning by shipping small things, then making them stranger.
 
+## about me
+
+i'm amrit, a computer science student from india. i'm interested in where software meets ai — not just using the tools, but understanding how they work and building things with them that feel a little ahead of their time.
+
+i learn by making: small tools, bots and experiments, shipped early and improved in public. most of what i know came from breaking something, figuring out why, and rebuilding it better.
+
+- **now** — exploring ai/ml and building with python + javascript
+- **learning** — how intelligent systems actually work under the hood
+- **principle** — if it looks like everyone else's, start again
+
 ```text
 status    building / exploring
 stack     python · javascript · node · sql · git
