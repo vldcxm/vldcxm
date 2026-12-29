@@ -13,8 +13,9 @@ focus     software that feels alive
 ```
 
 
-## Projects
+<a href="https://vldcxm.github.io/disaster-management/"><img src="./assets/projects.svg" alt="Projects — First Warning, interactive disaster management and early warning app, live" width="100%" /></a>
 
-▸ **[First Warning](https://vldcxm.github.io/disaster-management/)** — interactive disaster management & early warning app. Simulate a flood, cyclone, earthquake, landslide, heatwave or tsunami on a coastal village, run decision drills, pack a go-bag, and play the flood rescue game. One HTML file, no build step. [Live](https://vldcxm.github.io/disaster-management/) · [Code](https://github.com/vldcxm/disaster-management)
+[![Live](https://img.shields.io/badge/Live-Open%20app-3F6212?style=flat-square&labelColor=060708)](https://vldcxm.github.io/disaster-management/)
+[![Code](https://img.shields.io/badge/Code-disaster--management-3F6212?style=flat-square&labelColor=060708)](https://github.com/vldcxm/disaster-management)
 
 <img src="./assets/metrics.svg" alt="Activity, languages and telemetry" width="100%" />
