@@ -4,9 +4,7 @@
 [![Email](https://img.shields.io/badge/Email-Say%20hello-3F6212?style=flat-square&labelColor=060708)](mailto:amrit.exe@icloud.com)
 ![Profile views](https://komarev.com/ghpvc/?username=vldcxm&label=Profile%20views&color=3F6212&style=flat-square)
 
-cs student, building software and exploring ai. learning by shipping small things, then making them stranger.
-
-## about me
+## About me
 
 i'm amrit, a computer science student from india. i'm interested in where software meets ai — not just using the tools, but understanding how they work and building things with them that feel a little ahead of their time.
 
