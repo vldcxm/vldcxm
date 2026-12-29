@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="About Amrit — insights and habits">
+<rect width="1200" height="540" fill="#060708"/>
+<rect x="28" y="28" width="1144" height="484" fill="none" stroke="#8A8F8C" stroke-opacity=".45" stroke-dasharray="10 8"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace">
+  <text x="600" y="86" text-anchor="middle" font-size="25" font-weight="700" letter-spacing="5" fill="#C8FF3D">ABOUT ME</text>
+  <line x1="72" y1="112" x2="1128" y2="112" stroke="#ffffff" stroke-opacity=".14"/>
+
+  <text x="72" y="158" font-size="19" font-weight="700" letter-spacing="3" fill="#7DD3FC">KEY SIGNALS</text>
+
+  <text x="72" y="202" font-size="23" font-weight="700" fill="#F4F4F2"><tspan fill="#FACC15">▸ </tspan>CS Student · India</text>
+  <text x="102" y="234" font-size="19" fill="#A7ADA9">Interested in where software meets AI — building things</text>
+  <text x="102" y="262" font-size="19" fill="#A7ADA9">that feel a little ahead of their time.</text>
+
+  <text x="72" y="312" font-size="23" font-weight="700" fill="#F4F4F2"><tspan fill="#FACC15">★ </tspan>Learns by Making</text>
+  <text x="102" y="344" font-size="19" fill="#A7ADA9">Small tools, bots and experiments — shipped early,</text>
+  <text x="102" y="372" font-size="19" fill="#A7ADA9">broken, understood, rebuilt better.</text>
+
+  <text x="72" y="422" font-size="23" font-weight="700" fill="#F4F4F2"><tspan fill="#C8FF3D">&gt; </tspan>Operating Principle</text>
+  <text x="102" y="454" font-size="19" fill="#A7ADA9">If it looks like everyone else's, start again.</text>
+
+  <line x1="72" y1="478" x2="1128" y2="478" stroke="#ffffff" stroke-opacity=".14"/>
+  <text x="72" y="504" font-size="16" fill="#8A8F8C">Now: <tspan fill="#C8FF3D">AI/ML · Python + JavaScript</tspan></text>
+  <text x="640" y="504" font-size="16" fill="#8A8F8C">Learning: <tspan fill="#7DD3FC">how intelligent systems work</tspan></text>
+</g>
+</svg>
