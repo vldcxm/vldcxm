@@ -2,7 +2,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-3F6212?style=flat-square&labelColor=060708)](https://www.linkedin.com/in/notsoamrit/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-3F6212?style=flat-square&labelColor=060708)](mailto:amrit.exe@icloud.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-3F6212?style=flat-square&labelColor=060708)](https://www.instagram.com/notsoamritt/)
 ![Profile views](https://komarev.com/ghpvc/?username=vldcxm&label=Profile%20views&color=3F6212&style=flat-square)
 
 cs student, building software and exploring ai. learning by shipping small things, then making them stranger.
