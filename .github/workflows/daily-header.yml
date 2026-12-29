@@ -1,0 +1,29 @@
+name: daily redraw
+
+on:
+  schedule:
+    - cron: "35 18 * * *" # 00:05 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/generate_header.py
+      - run: python scripts/generate_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/header.svg assets/metrics.svg
+          git diff --cached --quiet || git commit -m "Daily redraw"
+          git push
