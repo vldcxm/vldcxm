@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" role="img" aria-label="Projects — First Warning, early-warning sim, live">
-<rect width="1200" height="180" fill="#060708"/>
-<rect x="20" y="20" width="1160" height="140" fill="none" stroke="#8A8F8C" stroke-opacity=".45" stroke-dasharray="10 8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" role="img" aria-label="Projects — First Warning and SNAG, both live">
+<rect width="1200" height="236" fill="#060708"/>
+<rect x="20" y="20" width="1160" height="196" fill="none" stroke="#8A8F8C" stroke-opacity=".45" stroke-dasharray="10 8"/>
 <g font-family="ui-monospace,Menlo,Consolas,monospace">
 <text x="56" y="62" font-size="21" font-weight="700" letter-spacing="5" fill="#C8FF3D">PROJECTS</text>
-<text x="1144" y="62" text-anchor="end" font-size="14" letter-spacing="2" fill="#8A8F8C">01 LIVE</text>
+<text x="1144" y="62" text-anchor="end" font-size="14" letter-spacing="2" fill="#8A8F8C">02 LIVE</text>
 <line x1="56" y1="80" x2="1144" y2="80" stroke="#ffffff" stroke-opacity=".14"/>
 <text x="56" y="120" font-size="16" fill="#7DD3FC">01</text>
 <text x="102" y="120" xml:space="preserve" font-size="18" font-weight="700" fill="#C8FF3D">/!\</text>
@@ -12,7 +12,15 @@
 <text x="884" y="120" font-size="14" letter-spacing="1" fill="#8A8F8C">HTML · JS</text>
 <circle cx="1040" cy="114" r="5" fill="#C8FF3D"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="1056" y="120" font-size="15" font-weight="700" letter-spacing="2" fill="#C8FF3D">LIVE</text>
-<line x1="56" y1="144" x2="1144" y2="144" stroke="#ffffff" stroke-opacity=".14"/>
-<text x="56" y="170" font-size="14" fill="#8A8F8C"><tspan fill="#C8FF3D">▸ </tspan>vldcxm.github.io/disaster-management</text>
-<text x="1144" y="170" text-anchor="end" font-size="13" letter-spacing="3" fill="#8A8F8C">VLDCXM · INDEX</text>
+<line x1="56" y1="140" x2="1144" y2="140" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="56" y="176" font-size="16" fill="#7DD3FC">02</text>
+<text x="102" y="176" xml:space="preserve" font-size="18" font-weight="700" fill="#C8FF3D">&gt;&gt;</text>
+<text x="172" y="176" font-size="20" font-weight="800" letter-spacing="1" fill="#F4F4F2">SNAG</text>
+<text x="392" y="176" font-size="16" fill="#A7ADA9">share-first media downloader — 8 platforms</text>
+<text x="884" y="176" font-size="14" letter-spacing="1" fill="#8A8F8C">PYTHON · JS</text>
+<circle cx="1040" cy="170" r="5" fill="#C8FF3D"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="1056" y="176" font-size="15" font-weight="700" letter-spacing="2" fill="#C8FF3D">LIVE</text>
+<line x1="56" y1="200" x2="1144" y2="200" stroke="#ffffff" stroke-opacity=".14"/>
+<text x="56" y="226" font-size="14" fill="#8A8F8C"><tspan fill="#C8FF3D">▸ </tspan>vldcxm.github.io/disaster-management · snag-downloader.vercel.app</text>
+<text x="1144" y="226" text-anchor="end" font-size="13" letter-spacing="3" fill="#8A8F8C">VLDCXM · INDEX</text>
 </g></svg>

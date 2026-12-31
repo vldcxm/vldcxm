@@ -12,6 +12,9 @@ PROJECTS = [
     ("/!\\", "FIRST WARNING",
      "early-warning sim — 6 hazards, drills, rescue",
      "HTML · JS", "LIVE", "#C8FF3D"),
+    (">>", "SNAG",
+     "share-first media downloader — 8 platforms",
+     "PYTHON · JS", "LIVE", "#C8FF3D"),
 ]
 
 W = 1200
@@ -29,7 +32,7 @@ def main():
     live = sum(1 for p in PROJECTS if p[4] == "LIVE")
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" role="img" '
-        'aria-label="Projects — First Warning, early-warning sim, live">',
+        'aria-label="Projects — First Warning and SNAG, both live">',
         f'<rect width="{W}" height="{h}" fill="#060708"/>',
         f'<rect x="20" y="20" width="{W - 40}" height="{h - 40}" fill="none" '
         'stroke="#8A8F8C" stroke-opacity=".45" stroke-dasharray="10 8"/>',
@@ -68,7 +71,8 @@ def main():
         f'<line x1="56" y1="{y + 4}" x2="1144" y2="{y + 4}" stroke="#ffffff" '
         'stroke-opacity=".14"/>',
         f'<text x="56" y="{y + 30}" font-size="14" fill="#8A8F8C">'
-        '<tspan fill="#C8FF3D">▸ </tspan>vldcxm.github.io/disaster-management</text>',
+        '<tspan fill="#C8FF3D">▸ </tspan>vldcxm.github.io/disaster-management'
+        ' · snag-downloader.vercel.app</text>',
         f'<text x="1144" y="{y + 30}" text-anchor="end" font-size="13" '
         'letter-spacing="3" fill="#8A8F8C">VLDCXM · INDEX</text>',
         '</g></svg>',
